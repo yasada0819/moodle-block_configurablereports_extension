@@ -158,3 +158,28 @@ $string['combo_bargrouping']      = '棒のグループ分け';
 $string['combo_bargrouping_help'] = '複数の棒グラフ系列の表示方法を選択します。';
 $string['combo_dualaxis']         = 'Y軸を分ける';
 $string['combo_dualaxis_help']    = '棒グラフを左軸、折れ線を右軸として分けます。値の範囲が大きく異なる場合に有用です。';
+
+// --- タイルチャート ---
+$string['tiledchart'] = 'タイルチャート';
+
+$string['tiledchart_group_field']      = 'グループ列（タイルキー）';
+$string['tiledchart_group_field_help'] = 'タイルの分割に使用する列。ユニークな値ごとに1つのグラフを生成します。';
+$string['tiledchart_x_field']          = 'X軸 / ラベル列';
+$string['tiledchart_x_field_help']     = 'bar/line/area: X軸ラベル。pie/doughnut: スライスのラベル。radar: 軸の名前。';
+
+$string['tiledchart_charttype']     = 'グラフタイプ';
+$string['tiledchart_type_bar']      = '棒グラフ';
+$string['tiledchart_type_line']     = '折れ線グラフ';
+$string['tiledchart_type_area']     = '面グラフ';
+$string['tiledchart_type_pie']      = '円グラフ';
+$string['tiledchart_type_doughnut'] = 'ドーナツ';
+$string['tiledchart_type_radar']    = 'レーダー';
+
+$string['tiledchart_columns']      = '1行あたりのタイル数';
+$string['tiledchart_columns_help'] = '1行に並べるタイルの数。「自動」はタイル幅の設定に基づいて自動決定します。';
+$string['tiledchart_columns_auto'] = '自動';
+
+$string['tiledchart_tilewidth']       = 'タイルの幅（px）';
+$string['tiledchart_tilewidth_help']  = '各タイルの幅（ピクセル）。列数が「自動」のときに使用されます。';
+$string['tiledchart_tileheight']      = 'タイルの高さ（px）';
+$string['tiledchart_tileheight_help'] = '各タイルの高さ（ピクセル）。';

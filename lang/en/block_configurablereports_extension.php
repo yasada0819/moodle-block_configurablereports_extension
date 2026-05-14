@@ -158,3 +158,28 @@ $string['combo_bargrouping']      = 'Bar grouping';
 $string['combo_bargrouping_help'] = 'Select how multiple bar series are displayed.';
 $string['combo_dualaxis']         = 'Dual Y axis';
 $string['combo_dualaxis_help']    = 'Use separate Y axes for bar (left) and line (right) series. Useful when the value ranges differ significantly.';
+
+// --- tiled chart ---
+$string['tiledchart'] = 'Tiled chart';
+
+$string['tiledchart_group_field']      = 'Group column (tile key)';
+$string['tiledchart_group_field_help'] = 'The column used to split data into tiles. One chart is generated per unique value.';
+$string['tiledchart_x_field']          = 'X axis / label column';
+$string['tiledchart_x_field_help']     = 'bar/line/area: X axis label. pie/doughnut: slice label. radar: axis name.';
+
+$string['tiledchart_charttype']    = 'Chart type';
+$string['tiledchart_type_bar']     = 'Bar';
+$string['tiledchart_type_line']    = 'Line';
+$string['tiledchart_type_area']    = 'Area';
+$string['tiledchart_type_pie']     = 'Pie';
+$string['tiledchart_type_doughnut'] = 'Doughnut';
+$string['tiledchart_type_radar']   = 'Radar';
+
+$string['tiledchart_columns']      = 'Columns per row';
+$string['tiledchart_columns_help'] = 'Number of tiles per row. "Auto" uses the tile width setting to determine how many fit.';
+$string['tiledchart_columns_auto'] = 'Auto';
+
+$string['tiledchart_tilewidth']      = 'Tile width (px)';
+$string['tiledchart_tilewidth_help'] = 'Width of each tile in pixels. Used when columns is set to Auto.';
+$string['tiledchart_tileheight']      = 'Tile height (px)';
+$string['tiledchart_tileheight_help'] = 'Height of each tile in pixels.';
