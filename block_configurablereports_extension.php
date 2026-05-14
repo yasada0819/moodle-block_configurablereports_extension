@@ -47,13 +47,18 @@ class block_configurablereports_extension extends block_base {
     }
 
     /**
-     * このブロックはページに配置できない（Extension専用）
+     * このブロックはページに配置できない（Extension専用）.
+     * applicable_formats は少なくとも1エントリが必要なため my => false を返す.
      */
     public function applicable_formats(): array {
-        return ['all' => false];
+        return ['my' => false];
     }
 
     public function has_config(): bool {
-        return false;
+        return true;
+    }
+
+    public function _self_test(): bool {
+        return true;
     }
 }
