@@ -29,6 +29,38 @@ defined('MOODLE_INTERNAL') || die;
 
 if ($ADMIN->fulltree) {
 
+    // --- グラフエンジン ---
+
+    $settings->add(new admin_setting_heading(
+        'block_configurablereports_extension/heading_graph',
+        get_string('heading_graph', 'block_configurablereports_extension'),
+        ''
+    ));
+
+    $settings->add(new admin_setting_configselect(
+        'block_configurablereports_extension/graphlibrary',
+        get_string('graphlibrary', 'block_configurablereports_extension'),
+        get_string('graphlibrary_desc', 'block_configurablereports_extension'),
+        'pchart',
+        [
+            'pchart'  => 'pChart (default)',
+            'chartjs' => 'Chart.js',
+        ]
+    ));
+
+    // --- テンプレートエディタ ---
+
+    $settings->add(new admin_setting_configselect(
+        'block_configurablereports_extension/templateeditor',
+        get_string('templateeditor', 'block_configurablereports_extension'),
+        get_string('templateeditor_desc', 'block_configurablereports_extension'),
+        'classic',
+        [
+            'classic' => get_string('templateeditor_classic', 'block_configurablereports_extension'),
+            'gui'     => get_string('templateeditor_gui',     'block_configurablereports_extension'),
+        ]
+    ));
+
     // --- Extension コンポーネント個別 ON/OFF ---
 
     $settings->add(new admin_setting_heading(
