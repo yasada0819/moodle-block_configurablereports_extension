@@ -183,3 +183,6 @@ $string['tiledchart_tilewidth']       = 'タイルの幅（px）';
 $string['tiledchart_tilewidth_help']  = '各タイルの幅（ピクセル）。列数が「自動」のときに使用されます。';
 $string['tiledchart_tileheight']      = 'タイルの高さ（px）';
 $string['tiledchart_tileheight_help'] = '各タイルの高さ（ピクセル）。';
+
+// --- タイル散布図 / バブルチャート ---
+$string['tiledscatter'] = 'タイル散布図 / バブルチャート';

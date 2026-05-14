@@ -183,3 +183,6 @@ $string['tiledchart_tilewidth']      = 'Tile width (px)';
 $string['tiledchart_tilewidth_help'] = 'Width of each tile in pixels. Used when columns is set to Auto.';
 $string['tiledchart_tileheight']      = 'Tile height (px)';
 $string['tiledchart_tileheight_help'] = 'Height of each tile in pixels.';
+
+// --- tiled scatter / bubble chart ---
+$string['tiledscatter'] = 'Tiled scatter / bubble chart';
