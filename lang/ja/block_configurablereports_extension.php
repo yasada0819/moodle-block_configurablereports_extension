@@ -146,3 +146,15 @@ $string['scatter_rscale_auto']      = '自動（最大値に合わせてスケ�
 $string['scatter_rscale_manual']    = '手動（生の値をそのまま使用）';
 $string['scatter_rdefault']         = 'デフォルトの点 / バブルサイズ';
 $string['scatter_rdefault_help']    = 'バブル列が未選択のときの点のサイズ。自動スケーリング時の最大バブルサイズにも使用されます。';
+
+// --- コンボチャート（棒 + 折れ線） ---
+$string['combo'] = 'コンボチャート（棒 + 折れ線）';
+
+$string['combo_bar_fields']       = '棒グラフ系列';
+$string['combo_bar_fields_help']  = '棒グラフとして表示する列を選択します（複数選択可）。';
+$string['combo_line_fields']      = '折れ線系列';
+$string['combo_line_fields_help'] = '折れ線グラフとして表示する列を選択します（複数選択可）。';
+$string['combo_bargrouping']      = '棒のグループ分け';
+$string['combo_bargrouping_help'] = '複数の棒グラフ系列の表示方法を選択します。';
+$string['combo_dualaxis']         = 'Y軸を分ける';
+$string['combo_dualaxis_help']    = '棒グラフを左軸、折れ線を右軸として分けます。値の範囲が大きく異なる場合に有用です。';

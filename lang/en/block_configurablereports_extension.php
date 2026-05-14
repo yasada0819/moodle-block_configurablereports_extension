@@ -146,3 +146,15 @@ $string['scatter_rscale_auto']      = 'Auto (scale to max)';
 $string['scatter_rscale_manual']    = 'Manual (use raw value)';
 $string['scatter_rdefault']         = 'Default point / bubble size';
 $string['scatter_rdefault_help']    = 'Point size when no bubble column is selected. Also used as the maximum bubble size in auto scaling.';
+
+// --- combo chart (bar + line) ---
+$string['combo'] = 'Combo chart (bar + line)';
+
+$string['combo_bar_fields']       = 'Bar chart series';
+$string['combo_bar_fields_help']  = 'Select one or more columns to display as bar charts.';
+$string['combo_line_fields']      = 'Line chart series';
+$string['combo_line_fields_help'] = 'Select one or more columns to display as line charts.';
+$string['combo_bargrouping']      = 'Bar grouping';
+$string['combo_bargrouping_help'] = 'Select how multiple bar series are displayed.';
+$string['combo_dualaxis']         = 'Dual Y axis';
+$string['combo_dualaxis_help']    = 'Use separate Y axes for bar (left) and line (right) series. Useful when the value ranges differ significantly.';
