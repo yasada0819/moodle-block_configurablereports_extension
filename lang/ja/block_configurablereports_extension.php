@@ -204,3 +204,12 @@ $string['tiledpivot'] = 'タイルピボットチャート';
 
 $string['tiledpivot_tile_field']      = 'タイル分割の列';
 $string['tiledpivot_tile_field_help'] = 'タイルの分割単位になる列を選択します（例：年度、クラス）。この列の値の種類がそれぞれ1つのタイルになります。';
+
+
+// --- テンプレート GUIビルダー ---
+$string['template_ph_graphs']     = 'すべてのグラフ（##graphs##）';
+$string['template_ph_table']      = 'レポートテーブル（##reporttable##）';
+$string['template_ph_reportname'] = 'レポート名（##reportname##）';
+$string['template_ph_pagination'] = 'ページング（##pagination##）';
+$string['template_ph_export']     = 'エクスポートオプション（##exportoptions##）';
+$string['template_gui_loading']   = 'GUIビルダーを読み込み中...';

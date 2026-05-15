@@ -204,3 +204,12 @@ $string['tiledpivot'] = 'Tiled pivot chart';
 
 $string['tiledpivot_tile_field']      = 'Tile column';
 $string['tiledpivot_tile_field_help'] = 'Column whose distinct values determine how tiles are split (e.g. year, class). Each unique value becomes one tile.';
+
+
+// --- template GUI builder ---
+$string['template_ph_graphs']     = 'All graphs (##graphs##)';
+$string['template_ph_table']      = 'Report table (##reporttable##)';
+$string['template_ph_reportname'] = 'Report name (##reportname##)';
+$string['template_ph_pagination'] = 'Pagination (##pagination##)';
+$string['template_ph_export']     = 'Export options (##exportoptions##)';
+$string['template_gui_loading']   = 'Loading GUI builder...';
