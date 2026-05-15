@@ -24,11 +24,11 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-$plugin->version   = 2026051400;
+$plugin->version   = 2026051500;
 $plugin->requires  = 2024042200; // Moodle 4.4+
 $plugin->component = 'block_configurablereports_extension';
 $plugin->maturity  = MATURITY_ALPHA;
-$plugin->release   = '0.1.0';
+$plugin->release   = '0.1.1';
 
 // 対応する block_configurable_reports のバージョン範囲.
 // block_configurable_reports 5.2.0 (chartjs branch) 以上を想定.
