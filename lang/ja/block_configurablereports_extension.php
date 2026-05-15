@@ -186,3 +186,21 @@ $string['tiledchart_tileheight_help'] = '各タイルの高さ（ピクセル）
 
 // --- タイル散布図 / バブルチャート ---
 $string['tiledscatter'] = 'タイル散布図 / バブルチャート';
+
+// --- ピボットチャート ---
+$string['pivotchart'] = 'ピボットチャート';
+
+$string['pivotchart_x_field']           = 'X軸の列';
+$string['pivotchart_x_field_help']      = 'X軸ラベルになる列を選択します（例：氏名、日付）。この列の値の種類がX軸の目盛りになります。';
+$string['pivotchart_series_field']      = 'シリーズの列（色分け）';
+$string['pivotchart_series_field_help'] = '棒や線の色分けに使う列を選択します（例：科目、カテゴリ）。この列の値の種類がそれぞれ1つの色（系列）になります。';
+$string['pivotchart_value_field']       = '値の列';
+$string['pivotchart_value_field_help']  = 'Y軸にプロットする数値列を選択します。';
+$string['pivotchart_value_agg']         = '集計方法';
+$string['pivotchart_value_agg_help']    = 'X軸とシリーズの組み合わせが複数行ある場合の集計方法を選択します。合計はSum、平均はAverage、行数をカウントするにはCountを選択してください（Countの場合は値列の内容を問わず行数をカウントします）。';
+
+// --- タイルピボットチャート ---
+$string['tiledpivot'] = 'タイルピボットチャート';
+
+$string['tiledpivot_tile_field']      = 'タイル分割の列';
+$string['tiledpivot_tile_field_help'] = 'タイルの分割単位になる列を選択します（例：年度、クラス）。この列の値の種類がそれぞれ1つのタイルになります。';

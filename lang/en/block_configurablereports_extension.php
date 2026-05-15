@@ -186,3 +186,21 @@ $string['tiledchart_tileheight_help'] = 'Height of each tile in pixels.';
 
 // --- tiled scatter / bubble chart ---
 $string['tiledscatter'] = 'Tiled scatter / bubble chart';
+
+// --- pivot chart ---
+$string['pivotchart'] = 'Pivot chart';
+
+$string['pivotchart_x_field']           = 'X-axis column';
+$string['pivotchart_x_field_help']      = 'Column whose distinct values become the X-axis labels (e.g. student name, date).';
+$string['pivotchart_series_field']      = 'Series column (colour)';
+$string['pivotchart_series_field_help'] = 'Column whose distinct values become the series (colours), e.g. subject, category. Each unique value in this column becomes one bar/line colour.';
+$string['pivotchart_value_field']       = 'Value column';
+$string['pivotchart_value_field_help']  = 'Numeric column to plot on the Y-axis.';
+$string['pivotchart_value_agg']         = 'Aggregation';
+$string['pivotchart_value_agg_help']    = 'How to aggregate when multiple rows share the same X / series combination. Use "Sum" for totals, "Average" for means, "Count" to count rows regardless of the value column.';
+
+// --- tiled pivot chart ---
+$string['tiledpivot'] = 'Tiled pivot chart';
+
+$string['tiledpivot_tile_field']      = 'Tile column';
+$string['tiledpivot_tile_field_help'] = 'Column whose distinct values determine how tiles are split (e.g. year, class). Each unique value becomes one tile.';
