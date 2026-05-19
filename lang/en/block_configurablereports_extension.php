@@ -68,6 +68,9 @@ $string['nahandling_help']      = 'How to treat non-numeric or missing values wh
 $string['nahandling_exclude']   = 'Exclude from aggregation (default)';
 $string['nahandling_zero']      = 'Treat as zero';
 
+$string['show_legend']      = 'Show legend';
+$string['show_legend_help'] = 'Display the chart legend. Uncheck to hide the legend and reduce clutter, especially when there are many series.';
+
 // --- aggregation ---
 $string['aggregation_none']   = 'None (raw values)';
 $string['aggregation_count']  = 'Count';
@@ -78,6 +81,7 @@ $string['aggregation_q1']     = 'Q1 (25th percentile)';
 $string['aggregation_median'] = 'Median (Q2)';
 $string['aggregation_q3']     = 'Q3 (75th percentile)';
 $string['aggregation_max']    = 'Max';
+
 
 // --- radar chart ---
 $string['radar']               = 'Radar chart';

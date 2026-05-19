@@ -120,6 +120,11 @@ class tiledpivot_form extends moodleform {
         $mform->setType('tileheight', PARAM_INT);
         $mform->addHelpButton('tileheight', 'tiledchart_tileheight', $ext);
 
+        $mform->addElement('advcheckbox', 'show_legend',
+            get_string('show_legend', $ext));
+        $mform->setDefault('show_legend', 1);
+        $mform->addHelpButton('show_legend', 'show_legend', $ext);
+
         $this->add_action_buttons(true, get_string('add'));
     }
 

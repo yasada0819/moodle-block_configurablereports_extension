@@ -166,11 +166,12 @@ class plugin_tiledpivot extends plugin_base {
             return '';
         }
 
-        $charttype  = !empty($data->charttype)   ? $data->charttype      : 'bar';
-        $tilewidth  = !empty($data->tilewidth)   ? (int)$data->tilewidth  : 400;
-        $tileheight = !empty($data->tileheight)  ? (int)$data->tileheight : 300;
-        $columns    = !empty($data->tilecolumns) ? $data->tilecolumns     : 'auto';
-        $stacked    = !empty($data->bargrouping) && $data->bargrouping === 'stacked';
+        $charttype  = !empty($data->charttype)    ? $data->charttype       : 'bar';
+        $tilewidth  = !empty($data->tilewidth)    ? (int)$data->tilewidth  : 400;
+        $tileheight = !empty($data->tileheight)   ? (int)$data->tileheight : 300;
+        $columns    = !empty($data->tilecolumns)  ? $data->tilecolumns     : 'auto';
+        $stacked    = !empty($data->bargrouping)  && $data->bargrouping    === 'stacked';
+        $showlegend = !isset($data->show_legend)  || !empty($data->show_legend);
 
         if ($columns === 'auto') {
             $tilestyle = 'width:' . $tilewidth . 'px;';
@@ -203,7 +204,6 @@ class plugin_tiledpivot extends plugin_base {
             $labels = $tiledata['__labels__'];
             unset($tiledata['__labels__']);
 
-            $showlegend = count($tiledata) > 1;
             $datasets   = [];
             $colorindex = 0;
 

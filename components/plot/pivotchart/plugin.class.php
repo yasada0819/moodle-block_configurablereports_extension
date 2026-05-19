@@ -152,11 +152,12 @@ class plugin_pivotchart extends plugin_base {
         $labels = $pivotdata['__labels__'];
         unset($pivotdata['__labels__']);
 
-        $charttype  = !empty($data->charttype)   ? $data->charttype   : 'bar';
-        $width      = !empty($data->width)       ? (int)$data->width  : 900;
-        $height     = !empty($data->height)      ? (int)$data->height : 500;
-        $horizontal = !empty($data->bardirection) && $data->bardirection === 'horizontal';
-        $stacked    = !empty($data->bargrouping)  && $data->bargrouping  === 'stacked';
+        $charttype   = !empty($data->charttype)    ? $data->charttype       : 'bar';
+        $width       = !empty($data->width)        ? (int)$data->width      : 900;
+        $height      = !empty($data->height)       ? (int)$data->height     : 500;
+        $horizontal  = !empty($data->bardirection) && $data->bardirection === 'horizontal';
+        $stacked     = !empty($data->bargrouping)  && $data->bargrouping    === 'stacked';
+        $showlegend  = !isset($data->show_legend)  || !empty($data->show_legend);
 
         $palette = [
             ['bg' => 'rgba(54,  162, 235, 0.8)', 'border' => 'rgba(54,  162, 235, 1)'],
@@ -201,7 +202,7 @@ class plugin_pivotchart extends plugin_base {
             'responsive'          => true,
             'maintainAspectRatio' => false,
             'plugins' => [
-                'legend' => ['position' => 'top'],
+                'legend' => ['display' => $showlegend, 'position' => 'top'],
             ],
             'scales' => [
                 'x' => $axisoptions,

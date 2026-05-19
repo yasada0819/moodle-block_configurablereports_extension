@@ -102,6 +102,11 @@ class pivotchart_form extends moodleform {
         $mform->setDefault('bargrouping', 'grouped');
         $mform->addHelpButton('bargrouping', 'bargrouping', $ext);
 
+        $mform->addElement('advcheckbox', 'show_legend',
+            get_string('show_legend', $ext));
+        $mform->setDefault('show_legend', 1);
+        $mform->addHelpButton('show_legend', 'show_legend', $ext);
+
         // --- サイズ設定 ---
         $mform->addElement('header', 'size', get_string('head_size', $ext));
 
