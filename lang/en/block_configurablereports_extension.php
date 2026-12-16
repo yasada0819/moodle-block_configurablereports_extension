@@ -22,7 +22,7 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-$string['pluginname'] = 'Configurable Reports Extension';
+$string['pluginname'] = 'Configurable Reports Extension (legacy)';
 
 // --- Extension component settings ---
 $string['heading_components']      = 'Extension components';
