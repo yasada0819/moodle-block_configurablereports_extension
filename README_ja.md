@@ -1,5 +1,9 @@
 # Configurable Reports Extension
 
+> **このプラグインの開発は終了しました。** 後継は [設定可能レポート 機能拡張（block_cr_extension）](https://github.com/yasada0819/moodle-block_cr_extension) です。グラフを Configurable Reports の外で描くので、Configurable Reports 本体の改修は要りません。このプラグインで作ったグラフは、後継の「旧グラフを移行」で移せます。このリポジトリは参照用に読み取り専用で残しています。
+
+[English](README.md)
+
 [Configurable Reports](https://github.com/jleyva/moodle-block_configurablereports) に Chart.js によるインタラクティブなグラフ描画・GUIテンプレートビルダー・追加権限プラグインを提供する Moodle ブロックプラグイン。
 
 本家プラグインへの改修を最小限に抑えつつ、豊富な追加機能を独立したリポジトリで管理できる設計になっている。

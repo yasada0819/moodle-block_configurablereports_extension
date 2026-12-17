@@ -1,5 +1,9 @@
 # Configurable Reports Extension
 
+> **This plugin is no longer developed.** Its successor is [Configurable Reports Extension (block_cr_extension)](https://github.com/yasada0819/moodle-block_cr_extension), which draws the charts outside Configurable Reports, so Configurable Reports itself needs no change. Charts made with this plugin can be moved there with "Migrate legacy charts". This repository is kept read-only for reference.
+
+[日本語](README_ja.md)
+
 A Moodle block plugin that extends [Configurable Reports](https://github.com/jleyva/moodle-block_configurablereports) with interactive Chart.js graph rendering, a GUI template builder, and additional permission plugins.
 
 This Extension is designed to work alongside the `extension_based` branch of the parent plugin, keeping changes to the core plugin minimal while providing a rich set of additional features independently.
